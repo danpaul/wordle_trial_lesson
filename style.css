@@ -38,7 +38,20 @@
 }
 
 .wrong {
-    background-color: #ccc;     /* gray */
+	/* assignment 2: changed bg-color from gray (#ccc) to dark gray) */ 
+    background-color: #787c7e;     /* dark gray */
     color: white;
 }
 
+/* assignment 5: added class .misplaced with yellow background */
+.misplaced {
+	background-color: #c9b458;
+	color: white;
+}
+
+/* assignment 6: wrong letters section */
+#wrongLetters {
+    min-height: 24px;
+    font-size: 18px;
+    letter-spacing: 4px;
+}
